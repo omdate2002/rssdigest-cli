@@ -1,0 +1,13 @@
+[project]
+name = "rssdigest-cli"
+version = "0.2.0"
+description = "Collect RSS entries into a deduplicated Markdown digest."
+authors = [{ name = "Tessa D." }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+rssdigest = "rssdigest.digest:main"
+
+[tool.setuptools]
+packages = ["rssdigest"]
